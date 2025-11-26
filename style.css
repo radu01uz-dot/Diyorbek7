@@ -1,0 +1,113 @@
+header{
+    display: flex;
+justify-content: space-around;
+align-content: center;
+background-color: black;
+}
+nav{
+display: flex;
+align-items: center;
+gap: 20px;
+}
+nav button{
+width: 192px;
+height: 82px;
+font-size: 20px ;
+font-weight: 300;
+background-color: #F1A900;
+}
+.box{
+display: flex;
+justify-content: space-around;
+background-color: #222222;
+height: 44px;
+align-items: center
+;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+.dot div{
+background-color: #F1A900 ;
+color: black;
+width: 235px;
+height: 73px;
+}
+.dot bek{
+background-color: black;
+color: white;
+width: 235px;
+height: 73px;
+}
+.olma div{
+ background-color: #F1A900;
+ color: black;
+ width: 235px;
+ height: 73px;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+}
+.olma a{
+    background-color: black;
+    color: white;
+    width: 235px;
+ height: 73px;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+}
+.olma{
+    display: flex;
+    gap: 30px;
+    
+
+}
+.div{
+    height: 797px;
+display: flex;
+align-items: center;
+justify-content: center;
+flex-direction: column;
+gap: 30px;
+background-image: url(./image\ 5.png);
+background-repeat: no-repeat;
+background-size: 100%;
+}
+.text{
+width: 966px;
+height: 202px;
+color: white;
+font-size: 64px;
+display: flex;
+align-items: center;
+ justify-content: center;
+ background-color: #F1A90054;
+}
+footer{
+    display: flex;
+justify-content: space-around;
+align-content: center;
+background-color: black;
+}
+
+.nav{
+    display: flex;
+align-items: center;
+gap: 50px;
+}
+.div lol{
+    background-color: black;
+    color: white;
+}
+
+
+
+
+
+
+
+
+
+
